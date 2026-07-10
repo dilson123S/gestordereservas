@@ -1,18 +1,54 @@
 ## Getting Started
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+# Gestor de Reservas - Marta Peluquería
 
-## Folder Structure
+## Descripción
 
-The workspace contains two folders by default, where:
+Este proyecto es una aplicación de consola desarrollada en Java para gestionar las reservas de una peluquería.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+El programa permite:
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+* Agendar una reserva.
+* Listar todas las reservas registradas.
+* Cancelar una reserva.
+* Ver el reporte del día con el total de citas y el dinero facturado.
+* Salir del programa.
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## Requisitos
 
-## Dependency Management
+* Java JDK 8 o superior.
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## Archivos del proyecto
+
+* `App.java` → Contiene el método `main` y ejecuta el menú principal.
+* `Menu.java` → Muestra el menú y lee la opción del usuario.
+* `Validador.java` → Valida el nombre del cliente, la hora y el servicio.
+* `Operaciones.java` → Gestiona las reservas mediante arreglos paralelos.
+
+## Cómo ejecutar el programa
+
+1. Abrir una terminal en la carpeta donde se encuentran los archivos `.java`.
+
+2. Compilar el proyecto:
+
+```bash
+javac *.java
+```
+
+3. Ejecutar el programa:
+
+```bash
+java App
+```
+
+## Funcionalidades
+
+1. Crear una reserva.
+2. Listar las reservas registradas.
+3. Cancelar una reserva.
+4. Mostrar el reporte del día.
+5. Salir del programa.
+
+## Autor
+
+Dilson Rivera Gutiérrez.
